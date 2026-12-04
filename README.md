@@ -37,3 +37,8 @@ python -m morabeza.resumo data/vendas_amostra.csv
 ```
 
 Ilha favorita: Maio
+
+
+## simuladores do k-means
+https://ml.kanaries.net/playground/kmeans
+https://jandrei.dev/en/tools/simulators/kmeans
