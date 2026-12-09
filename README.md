@@ -14,6 +14,7 @@ source .venv/bin/activate        # no Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
 rm Lab5_ficheiros.zip
 python -m zipfile -e Lab7_ficheiros.zip .
+pytest tests/test_relatorio_lab10.py -v
 ```
 
 ## Verificar o teu trabalho
